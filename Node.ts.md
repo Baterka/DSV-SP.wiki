@@ -1,3 +1,5 @@
+Node instance definition
+
 **Variables:**
 - id: `NodeId`
 - rightNode: `NodeReference`
