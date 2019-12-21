@@ -3,5 +3,5 @@
 - socket: `SocketReference | undefined`
 
 **Methods:**
-- constructor(`NodeId, SocketReference?`)
-- `public` toString(`boolean = false`): `string`
+- constructor(`id: NodeId, socket?: SocketReference`)
+- `public` toString(`connInfo: boolean = false`): `string`
