@@ -1,3 +1,4 @@
+
 All endpoints **require** and **respond** with media type `application/json`.
 ## **GET /** - Overview
 **Description:**
@@ -51,5 +52,35 @@ Set variable into Node
 	success: boolean,
 	error?: string,
 	variable?: any
+}
+```
+
+## **GET /signin**
+**Description:**
+Sign-in Node what was not Signed-in already into ring.
+**Request:**
+```javascript
+<empty>
+```
+ **Response:**
+```javascript
+{
+	success: boolean,
+	error?: string,
+}
+```
+
+## **GET /signout**
+**Description:**
+Sign-out Node what was not Signed-out already out of ring.
+**Request:**
+```javascript
+<empty>
+```
+ **Response:**
+```javascript
+{
+	success: boolean,
+	error?: string,
 }
 ```
