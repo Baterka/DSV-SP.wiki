@@ -42,7 +42,7 @@ Set variable into Node
 ```javascript
 {
 	variable: any,
-	fromId?: string(NodeId)
+	fromId?: string<NodeId>
 }
 ```
  **Response:**
