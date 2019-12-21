@@ -1,1 +1,1 @@
-* **[API Reference](https://github.com/Baterka/DSV-Semestralka/wiki/API-Reference)**
+## [API Reference](https://github.com/Baterka/DSV-Semestralka/wiki/API-Reference)
