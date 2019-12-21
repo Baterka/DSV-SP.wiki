@@ -1,8 +1,10 @@
 
+
 All endpoints **require** and **respond** with media type `application/json`.
 ## **GET /** - Overview
 **Description:**
 All main information about Node.
+
 **Request:**
 ```javascript
 <empty>
@@ -23,6 +25,7 @@ All main information about Node.
 ## **GET /variable**
 **Description:**
 Get variable saved in Node.
+
 **Request:**
 ```javascript
 <empty>
@@ -38,7 +41,8 @@ Get variable saved in Node.
  
 ## **POST /variable**
 **Description:**
-Set variable into Node
+Set variable into Node.
+
 **Request:**
 ```javascript
 {
@@ -58,6 +62,7 @@ Set variable into Node
 ## **GET /signin**
 **Description:**
 Sign-in Node what was not Signed-in already into ring.
+
 **Request:**
 ```javascript
 <empty>
@@ -73,6 +78,7 @@ Sign-in Node what was not Signed-in already into ring.
 ## **GET /signout**
 **Description:**
 Sign-out Node what was not Signed-out already out of ring.
+
 **Request:**
 ```javascript
 <empty>
