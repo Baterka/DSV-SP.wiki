@@ -1,3 +1,5 @@
+Identification of WebSocket.
+
 **Variables:**
 - id: `number`
 - socket: `WebSocket`
