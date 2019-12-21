@@ -14,8 +14,8 @@ All main information about Node.
 	variable: any,
 	signedIn: boolean,
 	leader: boolean,
-	circleHealthy: boolean,
-	slaves: string<NodeId>[]
+	circleHealthy?: boolean,
+	slaves?: string<NodeId>[]
 }
 ```
 	
