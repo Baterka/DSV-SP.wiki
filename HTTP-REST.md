@@ -11,7 +11,7 @@ All main information about Node.
 {
 	node: string<NodeId>,
 	rightNode: string<NodeId>,
-	variable: any
+	variable: any,
 	signedIn: boolean,
 	leader: boolean,
 	circleHealthy: boolean,
