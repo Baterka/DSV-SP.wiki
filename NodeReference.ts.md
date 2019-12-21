@@ -1,3 +1,5 @@
+Reference to Node and WebSocket tunnel between.
+
 **Variables:**
 - id: `NodeId`
 - socket: `SocketReference | undefined`
