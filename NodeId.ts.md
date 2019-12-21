@@ -1,6 +1,6 @@
 **Variables:**
-- ipAddress: `string`
--port: `number` 
+-ipAddress: `string`
+- port: `number` 
 -size: `number`
 
 **Methods:**
