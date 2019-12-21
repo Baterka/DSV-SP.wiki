@@ -1,7 +1,7 @@
 **Variables:**
--ipAddress: `string`
+- ipAddress: `string`
 - port: `number` 
--size: `number`
+- size: `number`
 
 **Methods:**
 - constructor(`ipAddress: string, port: number`)
