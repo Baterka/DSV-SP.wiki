@@ -1,10 +1,12 @@
 All endpoints **require** and **respond** with media type `application/json`.
-## **GET /** - Overview *(All main information about Node)*
-Request:
+## **GET /** - Overview
+**Description:**
+All main information about Node.
+**Request:**
 ```javascript
 <empty>
 ```
- Response:
+ **Response:**
 ```javascript
 {
 	node: string<NodeId>,
@@ -17,12 +19,14 @@ Request:
 }
 ```
 	
-## **GET /variable** - Get variable saved in Node
-Request:
+## **GET /variable**
+**Description:**
+Get variable saved in Node.
+**Request:**
 ```javascript
 <empty>
 ```
- Response:
+ **Response:**
 ```javascript
 {
 	success: boolean,
@@ -31,15 +35,17 @@ Request:
 }
 ```
  
-## **POST /variable** - Set variable into Node
-Request:
+## **POST /variable**
+**Description:**
+Set variable into Node
+**Request:**
 ```javascript
 {
 	variable: any,
 	fromId?: string(NodeId)
 }
 ```
- Response:
+ **Response:**
 ```javascript
 {
 	success: boolean,
