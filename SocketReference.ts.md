@@ -3,4 +3,4 @@
 - socket: `WebSocket`
 
 **Methods:**
-- constructor(`WebSocket, number = -1`)
+- constructor(`socket: WebSocket, id: number = -1`)
