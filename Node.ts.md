@@ -17,7 +17,7 @@
 - leaderId: `NodeId | undefined`
 
 **Methods:**
-- constructor(`rightNodeId: NodeId, nodeId: NodeId = new NodeId('127.0.0.1', 30001, isLeader = false`)
+- constructor(`rightNodeId: NodeId, nodeId: NodeId = new NodeId('127.0.0.1', 3000), isLeader: boolean = false`)
 - `static` sendMessage(`node: NodeReference, msg: Message`)
 - `public` getId(): `string`
 - `public` toString(): `string`
