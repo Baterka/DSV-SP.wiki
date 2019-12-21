@@ -1,4 +1,4 @@
-Node instance definition
+Node instance definition.
 
 **Variables:**
 - id: `NodeId`
