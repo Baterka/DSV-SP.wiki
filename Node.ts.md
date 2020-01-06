@@ -8,8 +8,7 @@ Node instance definition.
 - slaveNodes: `NodeReference[]`
 - electionParticipant: `boolean`
 - circleHealthy: `boolean`
-- log: `Function`
-- Log: `Debug.Debugger`
+- Log: `Logger`
 - httpServer: `Http.Server | undefined`
 - expressApp: `Express.Application | undefined`
 - wsServer: `WebSocket.Server | undefined`
