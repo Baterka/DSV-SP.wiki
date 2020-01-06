@@ -1,0 +1,2 @@
+**There are no tests at the moment**,
+but there is an [Postman Collection Export](https://github.com/Baterka/DSV-SP/blob/master/tests/DSV-SP.postman_collection.json) what can be used to easily control all [HTTP Endpoints](https://github.com/Baterka/DSV-SP/wiki/HTTP-REST) in [Postman](https://www.getpostman.com/)
