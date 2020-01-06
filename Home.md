@@ -13,4 +13,4 @@
 - `--port=<PORT>` - Port of this Node
 - `--rightIp=<IP>` - IP address of right Node to connect to
 - `--rightPort=<PORT>` -Port of right Node to connect to
-- `--leader=<true/false>` - Is this Node leader?
+- `--leader=<true/false>` - Is this Node leader? *(Optional)*
