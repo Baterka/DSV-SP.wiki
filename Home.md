@@ -3,7 +3,7 @@
 ## Run scripts usage
 **You can start (fork) Node by two commands:**
 1.  `yarn run debug -- <ARGUMENTS>`
-2. `yarn start -- <ARGUMENTS>`
+2.  `yarn start -- <ARGUMENTS>` (assuming you built source by `yarn buid`)
 
 *(You can always use `npm` instead of `yarn`)*
 
