@@ -1,13 +1,13 @@
 ## [API Reference](https://github.com/Baterka/DSV-Semestralka/wiki/API-Reference)
 
 ## Run scripts usage
-You can start (fork) Node by two commands:
+**You can start (fork) Node by two commands:**
 1.  `yarn run debug -- <ARGUMENTS>`
 2. `yarn start -- <ARGUMENTS>`
 
 *(You can always use `npm` instead of `yarn`)*
 
-Commands accepts those arguments:
+**Commands accepts those arguments:**
 
 - `--ip=<IP>` - IP address of this Node
 - `--port=<PORT>` - Port of this Node
