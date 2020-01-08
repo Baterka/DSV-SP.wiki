@@ -8,6 +8,7 @@ Node instance definition.
 - slaveNodes: `NodeReference[]`
 - electionParticipant: `boolean`
 - circleHealthy: `boolean`
+- timeStamp: `number`;
 - Log: `Logger`
 - httpServer: `Http.Server | undefined`
 - expressApp: `Express.Application | undefined`
@@ -28,6 +29,7 @@ Node instance definition.
 - `private` onConnection(`socket: WebSocket, req: Http.IncomingMessage`): `void`
 - `private` onMessageServer(`socket: WebSocket, rawMsg: string`): `void`
 - `private` setHealthCorrupted(): `void`
+- `private` incrementTimestamp(): `void`
 - `private` forwardMessage(`msg: Message`): `void`
 - `private` connectToSlaves(`slaves: { ipAddress: string, port: number } []`): `void`
 - `private` async initHealthCheck(): `Promise<void>`
